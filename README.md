@@ -6,7 +6,7 @@
 
 Aplicación de escritorio para controlar los almuerzos de un comedor corporativo: registra a cada comensal con su credencial, lo compara con lo proyectado y genera reportes en PDF.
 
-**Contexto:** primera versión del sistema. La versión actual es [SCA-MVC](https://github.com/f-Rra/Control-Almuerzos-MVC), una aplicación web publicada en Azure.
+**Contexto:** primera versión del sistema. La versión actual es [SCA-MVC](https://github.com/f-Rra/Control-Almuerzos-MVC), una aplicación web con ASP.NET Core.
 
 ## Capturas
 
@@ -69,9 +69,9 @@ Un empleado no puede registrarse dos veces en el mismo servicio: lo garantizan u
 
 ## Qué cambió en la versión web
 
-- **Del escritorio a la web.** Windows Forms con ADO.NET pasó a ASP.NET Core MVC con Entity Framework Core, publicada en Azure.
+- **Del escritorio a la web.** Windows Forms con ADO.NET pasó a ASP.NET Core MVC con Entity Framework Core.
 - **Acceso con usuarios y roles.** El escritorio no pedía inicio de sesión; la versión web usa ASP.NET Core Identity con roles de administrador y usuario.
-- **Lectores de red, tests y CI.** Una API REST para lectores RFID por Wi-Fi, 83 tests y un CI que los corre en cada push.
+- **Lectores de red, tests y CI.** Una API REST para lectores RFID por Wi-Fi, 86 tests y un CI que los corre en cada push.
 
 Está en [Control-Almuerzos-MVC](https://github.com/f-Rra/Control-Almuerzos-MVC).
 
