@@ -71,7 +71,7 @@ Un empleado no puede registrarse dos veces en el mismo servicio: lo garantizan u
 
 - **Del escritorio a la web.** Windows Forms con ADO.NET pasó a ASP.NET Core MVC con Entity Framework Core.
 - **Acceso con usuarios y roles.** El escritorio no pedía inicio de sesión; la versión web usa ASP.NET Core Identity con roles de administrador y usuario.
-- **Lectores de red, tests y CI.** Una API REST para lectores RFID por Wi-Fi, 86 tests y un CI que los corre en cada push.
+- **Lectores de red, tests y CI.** Una API REST para lectores RFID por Wi-Fi, 93 tests y un CI que los corre en cada push.
 
 Está en [Control-Almuerzos-MVC](https://github.com/f-Rra/Control-Almuerzos-MVC).
 
